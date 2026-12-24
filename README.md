@@ -1,6 +1,6 @@
 # Web Apps Catalog
 
-Private umbrella catalog for the **40** repositories in the SudarshanTechLabs **Web Apps** category.
+Private umbrella catalog for the **46** repositories in the SudarshanTechLabs **Web Apps** category.
 
 ## Repositories
 
@@ -19,20 +19,25 @@ Private umbrella catalog for the **40** repositories in the SudarshanTechLabs **
 | [EchoMate](https://github.com/SUDARSHANCHAUDHARI/EchoMate) | Voice-enabled AI assistant built with Streamlit, OpenAI, and ElevenLabs. | Python | Private |
 | [ElevatorDrama](https://github.com/SUDARSHANCHAUDHARI/ElevatorDrama) | An interactive cartoon elevator that makes every trip unnecessarily dramatic. | JavaScript | Public |
 | [FiveMoreMinutes](https://github.com/SUDARSHANCHAUDHARI/FiveMoreMinutes) | A sleepy desktop computer that takes eight attempts to wake up. | CSS | Public |
+| [Flockr](https://github.com/SUDARSHANCHAUDHARI/Flockr) | Dependency-free JS engine: a swarm of cursors rebuilds a web page section by section. | JavaScript | Private |
 | [FlowScreen](https://github.com/SUDARSHANCHAUDHARI/FlowScreen) | Reactive digital signage prototype — mode-based scene presets, venue-specific display control, browser-first preview. Single-page Next.js prototype. 6 tests. | TypeScript | Public |
 | [FridgePatrol](https://github.com/SUDARSHANCHAUDHARI/FridgePatrol) | Interactive cartoon refrigerator guarded by a tiny snack protector. | CSS | Public |
 | [GitFootScore](https://github.com/SUDARSHANCHAUDHARI/GitFootScore) | GitHub profile scorer that turns public activity into football-style player cards, ratings, scout reports, and embeddable PNGs. | TypeScript | Public |
 | [ImpossibleLightBulb](https://github.com/SUDARSHANCHAUDHARI/ImpossibleLightBulb) | A playful interactive light bulb that refuses to stay on. | HTML | Public |
 | [Keyception](https://github.com/SUDARSHANCHAUDHARI/Keyception) | A short interactive puzzle where every key unlocks another unnecessary lock. | CSS | Public |
 | [LanguageBridgeBot](https://github.com/SUDARSHANCHAUDHARI/LanguageBridgeBot) | LINE translation bot — 35+ languages with auto-detection, Stripe premium tier, MongoDB persistence. Node/Express. 75 tests passing (coverage 38%, threshold 70%). | JavaScript | Public |
+| [LineAndFound](https://github.com/SUDARSHANCHAUDHARI/LineAndFound) | Anonymous 1-on-1 random text and voice chat. No video, by decision. Next does not destroy the conversation. | JavaScript | Private |
 | [LoginChase](https://github.com/SUDARSHANCHAUDHARI/LoginChase) | A humorous accessible fake login button that avoids the user. | JavaScript | Public |
 | [MoodSwitch](https://github.com/SUDARSHANCHAUDHARI/MoodSwitch) | An unreliable interactive room switch built with HTML, CSS, SVG, and vanilla JavaScript. | JavaScript | Public |
+| [MyLoyKrathong](https://github.com/SUDARSHANCHAUDHARI/MyLoyKrathong) | Prepare a Krathong, light its candle, make a wish and give it to a moonlit river - a single-page three.js piece for Loy Krathong. | HTML | Public |
 | [MyWindChimes](https://github.com/SUDARSHANCHAUDHARI/MyWindChimes) | Interactive digital museum of Asian wind chimes with procedural audio, Canvas physics, and React. | TypeScript | Private |
 | [PaperMonster](https://github.com/SUDARSHANCHAUDHARI/PaperMonster) | A mischievous cartoon printer that mangles nine documents before finally behaving. | CSS | Public |
 | [PRSignal](https://github.com/SUDARSHANCHAUDHARI/PRSignal) | Hybrid PR review enforcement — GitHub webhook → Slack DM → Chrome extension overlay. Express + SQLite + HMAC-verified webhooks. Single-instance production-ready. 13 tests. | TypeScript | Public |
 | [RenderLoop](https://github.com/SUDARSHANCHAUDHARI/RenderLoop) | Generative art gallery — 22 p5.js algorithms × 12 seeded variations = 264 specs. Playlist, fullscreen viewer, search. Next.js 16 + TypeScript. 18 tests. | TypeScript | Public |
 | [RepoMind](https://github.com/SUDARSHANCHAUDHARI/RepoMind) | AI-powered GitHub repo analyzer — 4-agent pipeline (architect / product / critic / builder) produces rebuild plans + MVP/SaaS prompts. Next.js 14. 10 tests. | TypeScript | Public |
+| [RoyalThaiSpa](https://github.com/SUDARSHANCHAUDHARI/RoyalThaiSpa) | RoyalThaiSpa booking platform | Dart | Private |
 | [RunawayButton](https://github.com/SUDARSHANCHAUDHARI/RunawayButton) | A playful vanilla JavaScript button that refuses to be clicked. | JavaScript | Public |
+| [ShopFrontKit](https://github.com/SUDARSHANCHAUDHARI/ShopFrontKit) | Multi-tenant white-label booking platform for spa, salon and barber shops | TypeScript | Private |
 | [ShyDoorbell](https://github.com/SUDARSHANCHAUDHARI/ShyDoorbell) | An interactive cartoon house entrance with an extremely shy resident. | JavaScript | Public |
 | [ShyMirror](https://github.com/SUDARSHANCHAUDHARI/ShyMirror) | An interactive cartoon mirror with a reflection that refuses to cooperate. | JavaScript | Public |
 | [SnoozeEscape](https://github.com/SUDARSHANCHAUDHARI/SnoozeEscape) | An interactive alarm clock that refuses to be stopped. | CSS | Public |
@@ -43,6 +48,7 @@ Private umbrella catalog for the **40** repositories in the SudarshanTechLabs **
 | [TinyChaos](https://github.com/SUDARSHANCHAUDHARI/TinyChaos) | 21 small interactions with unexpected reactions and terrible attitudes. | CSS | Public |
 | [TrashDash](https://github.com/SUDARSHANCHAUDHARI/TrashDash) | A stubborn trash-bin drag-and-drop game built with vanilla HTML, CSS, SVG, and JavaScript. | JavaScript | Public |
 | [UmbrellaProblems](https://github.com/SUDARSHANCHAUDHARI/UmbrellaProblems) | An interactive rainy cartoon about one spectacularly unhelpful umbrella. | JavaScript | Public |
+| [Vanish](https://github.com/SUDARSHANCHAUDHARI/Vanish) | A webcam invisibility cloak: pick any cloth colour and see the room, a picture or a video through it. | JavaScript | Private |
 | [VolumeWar](https://github.com/SUDARSHANCHAUDHARI/VolumeWar) | A stubborn cartoon speaker that fights every attempt to turn the volume down. | JavaScript | Public |
 | [WebsiteMonitor](https://github.com/SUDARSHANCHAUDHARI/WebsiteMonitor) | Generic website uptime monitor — point at any URL, captures full-page screenshots, writes status.json, optional Slack alerts. Node + Playwright. 9 offline tests + 1 live integration check. | JavaScript | Public |
 | [WindowWars](https://github.com/SUDARSHANCHAUDHARI/WindowWars) | An interactive storm scene where a stubborn window refuses to stay closed. | JavaScript | Public |
