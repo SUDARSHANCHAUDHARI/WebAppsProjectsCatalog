@@ -31,7 +31,7 @@ Private umbrella catalog for the **47** repositories in the SudarshanTechLabs **
 | [MoodSwitch](https://github.com/SUDARSHANCHAUDHARI/MoodSwitch) | An unreliable interactive room switch built with HTML, CSS, SVG, and vanilla JavaScript. | JavaScript | Public |
 | [MyLoyKrathong](https://github.com/SUDARSHANCHAUDHARI/MyLoyKrathong) | Prepare a Krathong, light its candle, make a wish and give it to a moonlit river - a single-page three.js piece for Loy Krathong. | HTML | Public |
 | [MyWindChimes](https://github.com/SUDARSHANCHAUDHARI/MyWindChimes) | Interactive digital museum of Asian wind chimes with procedural audio, Canvas physics, and React. | TypeScript | Private |
-| [PaiNai](https://github.com/SUDARSHANCHAUDHARI/PaiNai) | How to transit in BKK: a Bangkok rail route planner | JavaScript | Private |
+| [PaiNai](https://github.com/SUDARSHANCHAUDHARI/PaiNai) | How to transit in BKK: a Bangkok rail route planner | TypeScript | Private |
 | [PaperMonster](https://github.com/SUDARSHANCHAUDHARI/PaperMonster) | A mischievous cartoon printer that mangles nine documents before finally behaving. | CSS | Public |
 | [PRSignal](https://github.com/SUDARSHANCHAUDHARI/PRSignal) | Hybrid PR review enforcement — GitHub webhook → Slack DM → Chrome extension overlay. Express + SQLite + HMAC-verified webhooks. Single-instance production-ready. 13 tests. | TypeScript | Public |
 | [RenderLoop](https://github.com/SUDARSHANCHAUDHARI/RenderLoop) | Generative art gallery — 22 p5.js algorithms × 12 seeded variations = 264 specs. Playlist, fullscreen viewer, search. Next.js 16 + TypeScript. 18 tests. | TypeScript | Public |
