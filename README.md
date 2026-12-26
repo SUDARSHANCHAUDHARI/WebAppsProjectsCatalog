@@ -1,6 +1,8 @@
 # Web Apps Catalog
 
-Private umbrella catalog for the **47** repositories in the SudarshanTechLabs **Web Apps** category.
+Catalog of the **47** repositories in the SudarshanTechLabs **Web Apps** category.
+
+Links to repositories marked **Private** open only for the owner. Other visitors see GitHub's "404" page.
 
 ## Repositories
 
